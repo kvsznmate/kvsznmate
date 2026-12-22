@@ -154,6 +154,6 @@ Development on the **Unitree Go2-W** and **G1 humanoid** robots.
  
 ### Have a problem worth solving? [Let's talk.](mailto:mate.kovasznai@gmail.com)
  
-<img src="./footer-detection.svg" width="100%" alt="" />
+<img src="./footer-terminal.svg" width="100%" alt="" />
  
 </div>
