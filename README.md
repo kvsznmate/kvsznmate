@@ -6,12 +6,6 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/portfolio-kvsznmate.github.io-0d1117?style=flat-square&logo=githubpages&logoColor=4FC3F7&labelColor=161b22)](https://kvsznmate.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-matekovasznai-0d1117?style=flat-square&logo=linkedin&logoColor=4FC3F7&labelColor=161b22)](https://www.linkedin.com/in/matekovasznai/)
-[![Kaggle](https://img.shields.io/badge/kaggle-matekovasznai-0d1117?style=flat-square&logo=kaggle&logoColor=4FC3F7&labelColor=161b22)](https://www.kaggle.com/matekovasznai)
-[![Email](https://img.shields.io/badge/email-mate.kovasznai@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=4FC3F7&labelColor=161b22)](mailto:mate.kovasznai@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=kvsznmate&label=views&color=0d1117&style=flat-square&labelColor=161b22)
-
 </div>
 
 ## `~/about`
