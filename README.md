@@ -14,7 +14,6 @@
 [![Email](https://img.shields.io/badge/Email-mate.kovasznai@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mate.kovasznai@gmail.com)
  
 ![Profile views](https://komarev.com/ghpvc/?username=kvsznmate&label=Profile%20views&color=0288d1&style=flat-square)
-![Certified](https://img.shields.io/badge/DataCamp-Certified%20AI%20Engineer%20for%20Data%20Scientists-03EF62?style=flat-square&logo=datacamp&logoColor=white)
  
 </div>
  
