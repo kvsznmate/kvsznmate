@@ -149,10 +149,8 @@ Development on the **Unitree Go2-W** and **G1 humanoid** robots.
 </div>
  
 ---
+
  
-<div align="center">
- 
-### Have a problem worth solving? [Let's talk.](mailto:mate.kovasznai@gmail.com)
  
 <img src="./footer-terminal.svg" width="100%" alt="" />
  
