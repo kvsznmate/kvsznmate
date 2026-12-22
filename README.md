@@ -21,10 +21,10 @@ I like taking a model beyond the notebook: containerising it, deploying it and m
 When I'm not in the lab or behind a screen, I'm probably playing chess ♟️
 
 ```yaml
-currently_learning: [production MLOps, statistics, data storage]
+currently_learning: production MLOps, statistics
 currently_building: Counter-Strike 2 behavioural cloning agent
-looking_for:        ML / Data Science internship · Data Analyst · Translator
-fun_fact:           my robotics pipeline hits root tips with 0.5 mm error
+looking_for:       fun open source projects to work on
+fun_fact:           I commit to github everyday, but most of my commits are for ny private projects 👀
 ```
 
 ## `~/projects`
