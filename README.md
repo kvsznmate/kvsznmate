@@ -3,7 +3,7 @@
 <img src="./header-detection.svg" width="100%" alt="Mate Kovasznai — 3rd year Data Science &amp; AI student" />
  
 <a href="https://kvsznmate.github.io/Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=640&lines=3rd+year+Data+Science+%26+AI+student;Currently+learning+supply+chain+data+automation;NLP+%7C+Computer+Vision+%7C+MLOps+%7C+Robotics;Looking+for+an+ML+%2F+Data+internship" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=640&lines=3rd+year+Data+Science+%26+AI+student;Currently+learning+supply+chain+data+automation;NLP+%7C+Computer+Vision+%7C+MLOps+%7C+Robotics;Thanks+for+stopping+by+:)" alt="Typing SVG" />
 </a>
  
 <br/>
